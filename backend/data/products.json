@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Mouse",
+    "price": "500",
+    "description": "",
+    "image": "",
+    "category": "Accessories",
+    "id": 1764135571627
+  },
+  {
+    "name": "Gaming Laptop",
+    "originalPrice": "100000",
+    "sellingPrice": "85000",
+    "description": "",
+    "images": [],
+    "category": "Laptops",
+    "rating": "5",
+    "id": 1764136512859
+  },
+  {
+    "name": "ki",
+    "originalPrice": "12345",
+    "sellingPrice": "67767",
+    "description": "hi",
+    "images": [],
+    "category": "Software",
+    "rating": "5",
+    "id": 1764137597084
+  },
+  {
+    "id": 1764153179368,
+    "name": "Dell",
+    "originalPrice": "2000",
+    "sellingPrice": "1300",
+    "description": "Hi",
+    "category": "Computers",
+    "rating": "4",
+    "images": [
+      "http://localhost:5000/uploads/1764153179359-WhatsApp Image 2025-11-20 at 10.23.38 AM (1).jpeg"
+    ]
+  },
+  {
+    "id": 1764153205370,
+    "name": "API Test Product",
+    "originalPrice": "100",
+    "sellingPrice": "50",
+    "description": "Test description",
+    "category": "Accessories",
+    "rating": "5",
+    "images": [
+      "http://localhost:5000/uploads/1764153205369-dummy_test.txt"
+    ]
+  },
+  {
+    "id": 1764155358443,
+    "name": "HP",
+    "originalPrice": "30000",
+    "sellingPrice": "2345",
+    "description": "",
+    "category": "Computers",
+    "rating": "3",
+    "images": [
+      "http://localhost:5000/uploads/1764155358407-WhatsApp Image 2025-11-20 at 10.23.38 AM (1).jpeg",
+      "http://localhost:5000/uploads/1764155358408-WhatsApp Image 2025-11-20 at 10.23.38 AM.jpeg",
+      "http://localhost:5000/uploads/1764155358409-screencapture-app-superleap-lead-records-sT2CjN-3d1FmHNQ-2025-11-22-16_14_29 (1).png",
+      "http://localhost:5000/uploads/1764155358425-WhatsApp Image 2025-11-24 at 3.07.51 PM.jpeg",
+      "http://localhost:5000/uploads/1764155358429-screencapture-app-superleap-lead-records-sT2CjN-APm3px3Z-2025-11-24-13_33_55.png"
+    ]
+  }
+]
