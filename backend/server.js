@@ -7,7 +7,12 @@ const enquiryRoutes = require('./routes/enquiries');
 const authRoutes = require('./routes/auth');
 
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
+
+// Health Check Route
+app.get('/', (req, res) => {
+    res.send('Backend is running!');
+});
 
 // Middleware
 app.use(cors());

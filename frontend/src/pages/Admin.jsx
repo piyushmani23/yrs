@@ -27,7 +27,7 @@ const Admin = () => {
     };
 
     const fetchProducts = () => {
-        fetch('http://localhost:5000/api/products')
+        fetch(`${import.meta.env.VITE_API_URL}/api/products`)
             .then(res => res.json())
             .then(data => setProducts(data))
             .catch(err => console.error(err));
@@ -44,8 +44,8 @@ const Admin = () => {
     const handleSubmit = async (e) => {
         e.preventDefault();
         const url = editingId
-            ? `http://localhost:5000/api/products/${editingId}`
-            : 'http://localhost:5000/api/products';
+            ? `${import.meta.env.VITE_API_URL}/api/products/${editingId}`
+            : `${import.meta.env.VITE_API_URL}/api/products`;
         const method = editingId ? 'PUT' : 'POST';
 
         const data = new FormData();
@@ -98,7 +98,7 @@ const Admin = () => {
     const handleDelete = async (id) => {
         if (window.confirm('Are you sure you want to delete this product?')) {
             try {
-                await fetch(`http://localhost:5000/api/products/${id}`, {
+                await fetch(`${import.meta.env.VITE_API_URL}/api/products/${id}`, {
                     method: 'DELETE'
                 });
                 fetchProducts();

@@ -10,7 +10,7 @@ const Home = () => {
     const categories = ['All', 'Laptops', 'Computers', 'Accessories', 'Software', 'Repair Services'];
 
     useEffect(() => {
-        fetch('http://localhost:5000/api/products')
+        fetch(`${import.meta.env.VITE_API_URL}/api/products`)
             .then(res => res.json())
             .then(data => {
                 setProducts(data);
